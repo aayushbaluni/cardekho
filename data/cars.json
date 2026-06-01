@@ -1,0 +1,4322 @@
+[
+  {
+    "id": "maruti_alto_k10",
+    "make": "Maruti Suzuki",
+    "model": "Alto K10",
+    "variant": "VXi",
+    "price_lakh": 3.99,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 24.9,
+    "engine_cc": 998,
+    "safety_stars": 2,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 11
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 3,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 37
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 5,
+        "review": "Perfect first car. Easy to drive, low maintenance and fits my budget.",
+        "helpful_votes": 5
+      }
+    ]
+  },
+  {
+    "id": "maruti_s_presso",
+    "make": "Maruti Suzuki",
+    "model": "S-Presso",
+    "variant": "VXi+",
+    "price_lakh": 5.5,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 25.3,
+    "engine_cc": 998,
+    "safety_stars": 2,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Surprisingly feature-loaded for the price. Competitors charge more for less.",
+        "helpful_votes": 4
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 3,
+        "review": "As a new driver, the light steering and compact size built my confidence.",
+        "helpful_votes": 47
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 4,
+        "review": "My daily driver for office. Low maintenance and smooth in stop-go traffic.",
+        "helpful_votes": 40
+      }
+    ]
+  },
+  {
+    "id": "maruti_swift_vxi",
+    "make": "Maruti Suzuki",
+    "model": "Swift",
+    "variant": "VXi",
+    "price_lakh": 7.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 23.2,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car",
+      "highway"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Vikram T.",
+        "rating": 4,
+        "review": "Tight budget, no regrets. Does everything I need without breaking the bank.",
+        "helpful_votes": 12
+      },
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 8
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 4,
+        "review": "My daily driver for office. Low maintenance and smooth in stop-go traffic.",
+        "helpful_votes": 25
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 4,
+        "review": "Started driving with this. Insurance is affordable and resale is good.",
+        "helpful_votes": 32
+      }
+    ]
+  },
+  {
+    "id": "maruti_swift_zxi",
+    "make": "Maruti Suzuki",
+    "model": "Swift",
+    "variant": "ZXi AMT",
+    "price_lakh": 8.8,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 22.6,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 43
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 5,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 48
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Perfect first car. Easy to drive, low maintenance and fits my budget.",
+        "helpful_votes": 17
+      }
+    ]
+  },
+  {
+    "id": "hyundai_grand_i10_nios",
+    "make": "Hyundai",
+    "model": "Grand i10 Nios",
+    "variant": "Sportz",
+    "price_lakh": 7.9,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 20.7,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car",
+      "comfort"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Ananya B.",
+        "rating": 4,
+        "review": "Tight budget, no regrets. Does everything I need without breaking the bank.",
+        "helpful_votes": 43
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 4,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 25
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 3,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 47
+      }
+    ]
+  },
+  {
+    "id": "tata_tiago_xz",
+    "make": "Tata",
+    "model": "Tiago",
+    "variant": "XZ+",
+    "price_lakh": 7.85,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 19.8,
+    "engine_cc": 1199,
+    "safety_stars": 4,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "safety",
+      "first-car"
+    ],
+    "user_rating": 3.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Ananya B.",
+        "rating": 4,
+        "review": "Surprisingly feature-loaded for the price. Competitors charge more for less.",
+        "helpful_votes": 27
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 3,
+        "review": "Started driving with this. Insurance is affordable and resale is good.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 3,
+        "review": "Safety features like ESP and multiple airbags give great peace of mind.",
+        "helpful_votes": 6
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 23
+      }
+    ]
+  },
+  {
+    "id": "tata_tiago_amt",
+    "make": "Tata",
+    "model": "Tiago",
+    "variant": "XZ+ AMT",
+    "price_lakh": 8.55,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 19.2,
+    "engine_cc": 1199,
+    "safety_stars": 4,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "safety"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 48
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Had a minor accident — car absorbed impact well. Safety ratings are legit.",
+        "helpful_votes": 34
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 3,
+        "review": "Tight budget, no regrets. Does everything I need without breaking the bank.",
+        "helpful_votes": 12
+      }
+    ]
+  },
+  {
+    "id": "hyundai_i20_asta",
+    "make": "Hyundai",
+    "model": "i20",
+    "variant": "Asta",
+    "price_lakh": 10.5,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 20.4,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "premium",
+      "comfort",
+      "highway"
+    ],
+    "user_rating": 3.8,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 3,
+        "review": "Infotainment and ADAS features rival cars costing 5L more.",
+        "helpful_votes": 30
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 11
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "My daily driver for office. Low maintenance and smooth in stop-go traffic.",
+        "helpful_votes": 6
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 13
+      }
+    ]
+  },
+  {
+    "id": "hyundai_i20_ivt",
+    "make": "Hyundai",
+    "model": "i20",
+    "variant": "Asta IVT",
+    "price_lakh": 12.2,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 19.6,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sanjay P.",
+        "rating": 5,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 41
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 3,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 10
+      }
+    ]
+  },
+  {
+    "id": "maruti_baleno_delta",
+    "make": "Maruti Suzuki",
+    "model": "Baleno",
+    "variant": "Delta",
+    "price_lakh": 7.99,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 22.4,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "highway",
+      "comfort"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Amit K.",
+        "rating": 5,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 32
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 3,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 19
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 9
+      }
+    ]
+  },
+  {
+    "id": "maruti_baleno_zeta_cvt",
+    "make": "Maruti Suzuki",
+    "model": "Baleno",
+    "variant": "Zeta CVT",
+    "price_lakh": 10.3,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 22.9,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "comfort"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Deepa N.",
+        "rating": 4,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 13
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 5,
+        "review": "Surprisingly stable on highways. Cruises well at 100 kmph.",
+        "helpful_votes": 34
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 4,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 26
+      }
+    ]
+  },
+  {
+    "id": "maruti_wagon_r_cng",
+    "make": "Maruti Suzuki",
+    "model": "Wagon R",
+    "variant": "LXi CNG",
+    "price_lakh": 6.7,
+    "fuel_type": "CNG",
+    "transmission": "Manual",
+    "mileage_kmpl": 34.05,
+    "engine_cc": 998,
+    "safety_stars": 2,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Priya S.",
+        "rating": 5,
+        "review": "As a new driver, the light steering and compact size built my confidence.",
+        "helpful_votes": 8
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "My daily driver for office. Low maintenance and smooth in stop-go traffic.",
+        "helpful_votes": 37
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Surprisingly feature-loaded for the price. Competitors charge more for less.",
+        "helpful_votes": 33
+      }
+    ]
+  },
+  {
+    "id": "tata_tiago_ev",
+    "make": "Tata",
+    "model": "Tiago EV",
+    "variant": "XZ+ LR",
+    "price_lakh": 11.99,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 4,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "electric",
+      "first-car"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Vikram T.",
+        "rating": 3,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 28
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Instant torque is addictive. Acceleration in city traffic is amazing.",
+        "helpful_votes": 36
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Recommended for first-time buyers. Forgiving to drive and easy to park.",
+        "helpful_votes": 17
+      }
+    ],
+    "range_km": 315
+  },
+  {
+    "id": "honda_amaze_v_cvt",
+    "make": "Honda",
+    "model": "Amaze",
+    "variant": "V CVT",
+    "price_lakh": 9.9,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 19.0,
+    "engine_cc": 1199,
+    "safety_stars": 4,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "city",
+      "comfort",
+      "highway",
+      "family"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Sunita R.",
+        "rating": 5,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 3
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 3,
+        "review": "Spacious enough for a family of 4 plus luggage. Kids love the rear AC vents.",
+        "helpful_votes": 6
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 4,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 5
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 18
+      }
+    ]
+  },
+  {
+    "id": "maruti_dzire_vxi",
+    "make": "Maruti Suzuki",
+    "model": "Dzire",
+    "variant": "VXi",
+    "price_lakh": 8.99,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 23.3,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "highway",
+      "family"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Manoj W.",
+        "rating": 3,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 39
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Tight budget, no regrets. Does everything I need without breaking the bank.",
+        "helpful_votes": 33
+      },
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "review": "Third row is usable for short trips. Overall a practical family vehicle.",
+        "helpful_votes": 9
+      }
+    ]
+  },
+  {
+    "id": "maruti_dzire_zxi_amt",
+    "make": "Maruti Suzuki",
+    "model": "Dzire",
+    "variant": "ZXi AMT",
+    "price_lakh": 10.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 22.6,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "family"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "My daily driver for office. Low maintenance and smooth in stop-go traffic.",
+        "helpful_votes": 6
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "Surprisingly stable on highways. Cruises well at 100 kmph.",
+        "helpful_votes": 24
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Spacious enough for a family of 4 plus luggage. Kids love the rear AC vents.",
+        "helpful_votes": 15
+      }
+    ]
+  },
+  {
+    "id": "hyundai_aura_s_cng",
+    "make": "Hyundai",
+    "model": "Aura",
+    "variant": "S CNG",
+    "price_lakh": 9.1,
+    "fuel_type": "CNG",
+    "transmission": "Manual",
+    "mileage_kmpl": 28.4,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "family",
+      "highway"
+    ],
+    "user_rating": 4.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sunita R.",
+        "rating": 5,
+        "review": "Great family car. NCAP rating gave us confidence, kids are safe.",
+        "helpful_votes": 7
+      },
+      {
+        "author": "Priya S.",
+        "rating": 5,
+        "review": "Tight budget, no regrets. Does everything I need without breaking the bank.",
+        "helpful_votes": 6
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 4,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 18
+      }
+    ]
+  },
+  {
+    "id": "honda_city_v_cvt",
+    "make": "Honda",
+    "model": "City",
+    "variant": "V CVT",
+    "price_lakh": 14.5,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 18.4,
+    "engine_cc": 1498,
+    "safety_stars": 4,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "comfort",
+      "premium",
+      "family"
+    ],
+    "user_rating": 4.8,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 6
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 5,
+        "review": "Feels like a luxury car from inside. Worth every rupee.",
+        "helpful_votes": 27
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Great family car. NCAP rating gave us confidence, kids are safe.",
+        "helpful_votes": 30
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 21
+      }
+    ]
+  },
+  {
+    "id": "skoda_slavia_style",
+    "make": "Skoda",
+    "model": "Slavia",
+    "variant": "Style TSI AT",
+    "price_lakh": 17.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 16.2,
+    "engine_cc": 1498,
+    "safety_stars": 5,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "comfort",
+      "performance"
+    ],
+    "user_rating": 4.2,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Power delivery is linear and confidence-inspiring on highways.",
+        "helpful_votes": 40
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 36
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 8
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "Feels like a luxury car from inside. Worth every rupee.",
+        "helpful_votes": 7
+      }
+    ]
+  },
+  {
+    "id": "vw_virtus_topline",
+    "make": "Volkswagen",
+    "model": "Virtus",
+    "variant": "Topline TSI AT",
+    "price_lakh": 17.5,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.2,
+    "engine_cc": 1498,
+    "safety_stars": 5,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "performance",
+      "comfort"
+    ],
+    "user_rating": 4.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "DSG gearbox is lightning fast. Sporty driving experience at this price.",
+        "helpful_votes": 5
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 5,
+        "review": "Surprisingly stable on highways. Cruises well at 100 kmph.",
+        "helpful_votes": 40
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 45
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 4,
+        "review": "Infotainment and ADAS features rival cars costing 5L more.",
+        "helpful_votes": 28
+      }
+    ]
+  },
+  {
+    "id": "tata_punch_adventure",
+    "make": "Tata",
+    "model": "Punch",
+    "variant": "Adventure",
+    "price_lakh": 9.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 18.8,
+    "engine_cc": 1199,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "budget",
+      "off-road"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 32
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Took it to Spiti and Coorg — handled rough terrain with ease.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 4,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 25
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 4,
+        "review": "5-star NCAP rating was the main reason I bought this. Feels solid in build.",
+        "helpful_votes": 21
+      }
+    ]
+  },
+  {
+    "id": "tata_punch_accomplished_amt",
+    "make": "Tata",
+    "model": "Punch",
+    "variant": "Accomplished AMT",
+    "price_lakh": 11.2,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 18.2,
+    "engine_cc": 1199,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "comfort"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Arun C.",
+        "rating": 5,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 44
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 3,
+        "review": "5-star NCAP rating was the main reason I bought this. Feels solid in build.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Priya S.",
+        "rating": 3,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 11
+      }
+    ]
+  },
+  {
+    "id": "maruti_fronx_delta",
+    "make": "Maruti Suzuki",
+    "model": "Fronx",
+    "variant": "Delta Turbo",
+    "price_lakh": 9.99,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 21.8,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "highway"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Vikram T.",
+        "rating": 4,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 41
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 3,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 19
+      }
+    ]
+  },
+  {
+    "id": "maruti_fronx_alpha_at",
+    "make": "Maruti Suzuki",
+    "model": "Fronx",
+    "variant": "Alpha Turbo AT",
+    "price_lakh": 13.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 20.0,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "comfort"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 3
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 19
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 3,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 38
+      }
+    ]
+  },
+  {
+    "id": "hyundai_venue_s",
+    "make": "Hyundai",
+    "model": "Venue",
+    "variant": "S Turbo",
+    "price_lakh": 10.9,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 18.6,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "comfort"
+    ],
+    "user_rating": 4.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 47
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 5,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 26
+      },
+      {
+        "author": "Amit K.",
+        "rating": 5,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 5
+      }
+    ]
+  },
+  {
+    "id": "hyundai_venue_sx_dct",
+    "make": "Hyundai",
+    "model": "Venue",
+    "variant": "SX DCT",
+    "price_lakh": 14.25,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 18.0,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "comfort",
+      "premium"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 12
+      }
+    ]
+  },
+  {
+    "id": "kia_sonet_htx",
+    "make": "Kia",
+    "model": "Sonet",
+    "variant": "HTX Turbo",
+    "price_lakh": 13.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 18.3,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "comfort",
+      "highway"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Amit K.",
+        "rating": 4,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 24
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 3,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 47
+      }
+    ]
+  },
+  {
+    "id": "kia_sonet_gtx_plus",
+    "make": "Kia",
+    "model": "Sonet",
+    "variant": "GTX+ DCT",
+    "price_lakh": 16.89,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 18.3,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "premium",
+      "city",
+      "highway",
+      "performance"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 32
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Power delivery is linear and confidence-inspiring on highways.",
+        "helpful_votes": 17
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 15
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 4,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 7
+      }
+    ]
+  },
+  {
+    "id": "tata_nexon_smart",
+    "make": "Tata",
+    "model": "Nexon",
+    "variant": "Smart",
+    "price_lakh": 10.5,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 17.0,
+    "engine_cc": 1199,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "family"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Pooja H.",
+        "rating": 3,
+        "review": "My daily driver for office. Low maintenance and smooth in stop-go traffic.",
+        "helpful_votes": 37
+      },
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "review": "Great family car. NCAP rating gave us confidence, kids are safe.",
+        "helpful_votes": 19
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Safety features like ESP and multiple airbags give great peace of mind.",
+        "helpful_votes": 5
+      }
+    ]
+  },
+  {
+    "id": "tata_nexon_creative_amt",
+    "make": "Tata",
+    "model": "Nexon",
+    "variant": "Creative AMT",
+    "price_lakh": 13.85,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 16.5,
+    "engine_cc": 1199,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "family",
+      "comfort"
+    ],
+    "user_rating": 4.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 35
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "5-star NCAP rating was the main reason I bought this. Feels solid in build.",
+        "helpful_votes": 39
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Bought this for family trips. Boot space is excellent and ride is comfortable.",
+        "helpful_votes": 48
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "My daily driver for office. Low maintenance and smooth in stop-go traffic.",
+        "helpful_votes": 37
+      }
+    ]
+  },
+  {
+    "id": "hyundai_creta_s_cvt",
+    "make": "Hyundai",
+    "model": "Creta",
+    "variant": "S Turbo CVT",
+    "price_lakh": 16.5,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.0,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "comfort",
+      "city"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Deepa N.",
+        "rating": 5,
+        "review": "Great family car. NCAP rating gave us confidence, kids are safe.",
+        "helpful_votes": 45
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 3,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 22
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 3,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 23
+      }
+    ]
+  },
+  {
+    "id": "hyundai_creta_sx_diesel",
+    "make": "Hyundai",
+    "model": "Creta",
+    "variant": "SX(O) Diesel AT",
+    "price_lakh": 21.5,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 18.4,
+    "engine_cc": 1493,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "Bought this for family trips. Boot space is excellent and ride is comfortable.",
+        "helpful_votes": 45
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 3,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 14
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 5,
+        "review": "Infotainment and ADAS features rival cars costing 5L more.",
+        "helpful_votes": 3
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 30
+      }
+    ]
+  },
+  {
+    "id": "kia_seltos_htx_cvt",
+    "make": "Kia",
+    "model": "Seltos",
+    "variant": "HTX Turbo CVT",
+    "price_lakh": 18.5,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 16.1,
+    "engine_cc": 1482,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "comfort",
+      "premium"
+    ],
+    "user_rating": 4.2,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "Bought this for family trips. Boot space is excellent and ride is comfortable.",
+        "helpful_votes": 13
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 45
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 15
+      }
+    ]
+  },
+  {
+    "id": "kia_seltos_gtx_diesel",
+    "make": "Kia",
+    "model": "Seltos",
+    "variant": "GTX+ Diesel AT",
+    "price_lakh": 22.0,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 18.9,
+    "engine_cc": 1493,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "family",
+      "performance"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Pooja H.",
+        "rating": 5,
+        "review": "Sporty chassis and sharp steering make it fun to drive on weekends.",
+        "helpful_votes": 7
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Third row is usable for short trips. Overall a practical family vehicle.",
+        "helpful_votes": 43
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 3,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 27
+      }
+    ]
+  },
+  {
+    "id": "maruti_grand_vitara_hybrid",
+    "make": "Maruti Suzuki",
+    "model": "Grand Vitara",
+    "variant": "Alpha Hybrid",
+    "price_lakh": 19.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 27.97,
+    "engine_cc": 1490,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "comfort",
+      "premium",
+      "family"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 30
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 47
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 18
+      }
+    ]
+  },
+  {
+    "id": "toyota_hyryder_hybrid",
+    "make": "Toyota",
+    "model": "Urban Cruiser Hyryder",
+    "variant": "G Hybrid",
+    "price_lakh": 19.5,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 27.97,
+    "engine_cc": 1490,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "comfort",
+      "premium",
+      "family"
+    ],
+    "user_rating": 5.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Infotainment and ADAS features rival cars costing 5L more.",
+        "helpful_votes": 35
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "Third row is usable for short trips. Overall a practical family vehicle.",
+        "helpful_votes": 13
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 43
+      }
+    ]
+  },
+  {
+    "id": "vw_taigun_topline",
+    "make": "Volkswagen",
+    "model": "Taigun",
+    "variant": "Topline TSI AT",
+    "price_lakh": 19.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 16.5,
+    "engine_cc": 1498,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "performance",
+      "safety"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Vikram T.",
+        "rating": 4,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 24
+      },
+      {
+        "author": "Priya S.",
+        "rating": 5,
+        "review": "Power delivery is linear and confidence-inspiring on highways.",
+        "helpful_votes": 11
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "Safety features like ESP and multiple airbags give great peace of mind.",
+        "helpful_votes": 47
+      }
+    ]
+  },
+  {
+    "id": "skoda_kushaq_style",
+    "make": "Skoda",
+    "model": "Kushaq",
+    "variant": "Style TSI AT",
+    "price_lakh": 19.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 16.5,
+    "engine_cc": 1498,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "performance",
+      "safety"
+    ],
+    "user_rating": 5.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Deepa N.",
+        "rating": 5,
+        "review": "ADAS features work well in city. Lane assist and auto braking are a bonus.",
+        "helpful_votes": 37
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 5,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Sporty chassis and sharp steering make it fun to drive on weekends.",
+        "helpful_votes": 40
+      }
+    ]
+  },
+  {
+    "id": "mahindra_scorpio_n_z4",
+    "make": "Mahindra",
+    "model": "Scorpio N",
+    "variant": "Z4 Diesel MT",
+    "price_lakh": 18.99,
+    "fuel_type": "Diesel",
+    "transmission": "Manual",
+    "mileage_kmpl": 15.2,
+    "engine_cc": 2184,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "off-road",
+      "family",
+      "highway",
+      "adventure"
+    ],
+    "user_rating": 4.8,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Vikram T.",
+        "rating": 4,
+        "review": "Built for adventure. Roof rails, skid plates and ground clearance are all there.",
+        "helpful_votes": 27
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Third row is usable for short trips. Overall a practical family vehicle.",
+        "helpful_votes": 37
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 5,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 20
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 5,
+        "review": "Weekend adventure car. Handles broken roads and river crossings well.",
+        "helpful_votes": 27
+      }
+    ]
+  },
+  {
+    "id": "mahindra_scorpio_n_z8",
+    "make": "Mahindra",
+    "model": "Scorpio N",
+    "variant": "Z8 Diesel AT",
+    "price_lakh": 24.49,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 14.5,
+    "engine_cc": 2184,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "off-road",
+      "family",
+      "adventure",
+      "premium"
+    ],
+    "user_rating": 4.8,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Ground clearance is generous. Off-road modes actually work.",
+        "helpful_votes": 11
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Spacious enough for a family of 4 plus luggage. Kids love the rear AC vents.",
+        "helpful_votes": 39
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 30
+      },
+      {
+        "author": "Amit K.",
+        "rating": 5,
+        "review": "Drove through monsoon roads in Kerala — zero issues. Capable machine.",
+        "helpful_votes": 6
+      }
+    ]
+  },
+  {
+    "id": "mahindra_thar_roxx",
+    "make": "Mahindra",
+    "model": "Thar Roxx",
+    "variant": "MX5 Diesel AT",
+    "price_lakh": 22.49,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 15.2,
+    "engine_cc": 2184,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "off-road",
+      "adventure",
+      "premium",
+      "performance"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Deepa N.",
+        "rating": 4,
+        "review": "Weekend adventure car. Handles broken roads and river crossings well.",
+        "helpful_votes": 27
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Power delivery is linear and confidence-inspiring on highways.",
+        "helpful_votes": 8
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 4,
+        "review": "Adventure-ready from day one. Towing capacity is a bonus for campers.",
+        "helpful_votes": 37
+      }
+    ]
+  },
+  {
+    "id": "toyota_fortuner_petrol",
+    "make": "Toyota",
+    "model": "Fortuner",
+    "variant": "2.7 Petrol AT",
+    "price_lakh": 33.43,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 12.6,
+    "engine_cc": 2694,
+    "safety_stars": 4,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "family",
+      "off-road"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Rahul M.",
+        "rating": 3,
+        "review": "Spacious enough for a family of 4 plus luggage. Kids love the rear AC vents.",
+        "helpful_votes": 4
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Ground clearance is generous. Off-road modes actually work.",
+        "helpful_votes": 4
+      },
+      {
+        "author": "Amit K.",
+        "rating": 4,
+        "review": "Feels like a luxury car from inside. Worth every rupee.",
+        "helpful_votes": 33
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 5,
+        "review": "Surprisingly stable on highways. Cruises well at 100 kmph.",
+        "helpful_votes": 32
+      }
+    ]
+  },
+  {
+    "id": "mahindra_xuv700_ax5",
+    "make": "Mahindra",
+    "model": "XUV700",
+    "variant": "AX5 Diesel AT",
+    "price_lakh": 22.99,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 16.0,
+    "engine_cc": 2184,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "safety",
+      "premium"
+    ],
+    "user_rating": 4.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Vikram T.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 9
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "Spacious enough for a family of 4 plus luggage. Kids love the rear AC vents.",
+        "helpful_votes": 46
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 15
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "5-star NCAP rating was the main reason I bought this. Feels solid in build.",
+        "helpful_votes": 43
+      }
+    ]
+  },
+  {
+    "id": "tata_nexon_ev_smart",
+    "make": "Tata",
+    "model": "Nexon EV",
+    "variant": "Smart LR",
+    "price_lakh": 14.99,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "budget",
+      "electric"
+    ],
+    "user_rating": 4.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Arun C.",
+        "rating": 5,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 5
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 5,
+        "review": "Instant torque is addictive. Acceleration in city traffic is amazing.",
+        "helpful_votes": 45
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 44
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Had a minor accident — car absorbed impact well. Safety ratings are legit.",
+        "helpful_votes": 29
+      }
+    ],
+    "range_km": 325
+  },
+  {
+    "id": "tata_nexon_ev_creative",
+    "make": "Tata",
+    "model": "Nexon EV",
+    "variant": "Creative LR",
+    "price_lakh": 17.99,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "comfort",
+      "electric"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Amit K.",
+        "rating": 3,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 30
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 3,
+        "review": "Safety features like ESP and multiple airbags give great peace of mind.",
+        "helpful_votes": 44
+      },
+      {
+        "author": "Arun C.",
+        "rating": 5,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 37
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 5,
+        "review": "Running cost is ₹1/km vs ₹7/km on petrol. ROI in under 3 years.",
+        "helpful_votes": 40
+      }
+    ],
+    "range_km": 325
+  },
+  {
+    "id": "mahindra_be6",
+    "make": "Mahindra",
+    "model": "BE 6",
+    "variant": "Pack Two",
+    "price_lakh": 26.9,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "electric",
+      "premium",
+      "performance",
+      "highway"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sunita R.",
+        "rating": 5,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 32
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Running cost is ₹1/km vs ₹7/km on petrol. ROI in under 3 years.",
+        "helpful_votes": 34
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 4,
+        "review": "Infotainment and ADAS features rival cars costing 5L more.",
+        "helpful_votes": 16
+      }
+    ],
+    "range_km": 535
+  },
+  {
+    "id": "hyundai_creta_ev",
+    "make": "Hyundai",
+    "model": "Creta Electric",
+    "variant": "Excellence",
+    "price_lakh": 23.5,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "electric",
+      "premium",
+      "family",
+      "comfort"
+    ],
+    "user_rating": 4.2,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Rahul M.",
+        "rating": 5,
+        "review": "Instant torque is addictive. Acceleration in city traffic is amazing.",
+        "helpful_votes": 36
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 29
+      },
+      {
+        "author": "Arun C.",
+        "rating": 5,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 3,
+        "review": "Third row is usable for short trips. Overall a practical family vehicle.",
+        "helpful_votes": 34
+      }
+    ],
+    "range_km": 473
+  },
+  {
+    "id": "tata_safari_xza_plus",
+    "make": "Tata",
+    "model": "Safari",
+    "variant": "XZA+ AT",
+    "price_lakh": 26.49,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 16.3,
+    "engine_cc": 1956,
+    "safety_stars": 5,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "safety",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sunita R.",
+        "rating": 3,
+        "review": "ADAS features work well in city. Lane assist and auto braking are a bonus.",
+        "helpful_votes": 22
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 5,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 36
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 38
+      }
+    ]
+  },
+  {
+    "id": "kia_carens_prestige",
+    "make": "Kia",
+    "model": "Carens",
+    "variant": "Prestige Diesel MT",
+    "price_lakh": 16.99,
+    "fuel_type": "Diesel",
+    "transmission": "Manual",
+    "mileage_kmpl": 19.6,
+    "engine_cc": 1493,
+    "safety_stars": 3,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "budget",
+      "comfort"
+    ],
+    "user_rating": 3.8,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Great family car. NCAP rating gave us confidence, kids are safe.",
+        "helpful_votes": 10
+      },
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 37
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 33
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 3,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 36
+      }
+    ]
+  },
+  {
+    "id": "maruti_ertiga_vxi_cng",
+    "make": "Maruti Suzuki",
+    "model": "Ertiga",
+    "variant": "VXi CNG",
+    "price_lakh": 11.49,
+    "fuel_type": "CNG",
+    "transmission": "Manual",
+    "mileage_kmpl": 26.1,
+    "engine_cc": 1462,
+    "safety_stars": 3,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "budget",
+      "city",
+      "highway"
+    ],
+    "user_rating": 3.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Amit K.",
+        "rating": 4,
+        "review": "Surprisingly feature-loaded for the price. Competitors charge more for less.",
+        "helpful_votes": 22
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 3,
+        "review": "Surprisingly stable on highways. Cruises well at 100 kmph.",
+        "helpful_votes": 11
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Great family car. NCAP rating gave us confidence, kids are safe.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Amit K.",
+        "rating": 3,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 43
+      }
+    ]
+  },
+  {
+    "id": "toyota_innova_crysta_gx",
+    "make": "Toyota",
+    "model": "Innova Crysta",
+    "variant": "GX Diesel MT",
+    "price_lakh": 21.99,
+    "fuel_type": "Diesel",
+    "transmission": "Manual",
+    "mileage_kmpl": 15.1,
+    "engine_cc": 2393,
+    "safety_stars": 4,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "comfort",
+      "premium"
+    ],
+    "user_rating": 4.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 31
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 19
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Third row is usable for short trips. Overall a practical family vehicle.",
+        "helpful_votes": 7
+      },
+      {
+        "author": "Priya S.",
+        "rating": 5,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 39
+      }
+    ]
+  },
+  {
+    "id": "maruti_celerio_vxi",
+    "make": "Maruti Suzuki",
+    "model": "Celerio",
+    "variant": "VXi",
+    "price_lakh": 5.79,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 26.68,
+    "engine_cc": 998,
+    "safety_stars": 2,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Suresh N.",
+        "rating": 4,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 3,
+        "review": "Started driving with this. Insurance is affordable and resale is good.",
+        "helpful_votes": 49
+      },
+      {
+        "author": "Arun C.",
+        "rating": 5,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 42
+      }
+    ]
+  },
+  {
+    "id": "maruti_celerio_zxi_auto",
+    "make": "Maruti Suzuki",
+    "model": "Celerio",
+    "variant": "ZXi AMT",
+    "price_lakh": 6.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 26.68,
+    "engine_cc": 998,
+    "safety_stars": 2,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 5.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Pranav M.",
+        "rating": 5,
+        "review": "As a new driver, the light steering and compact size built my confidence.",
+        "helpful_votes": 26
+      },
+      {
+        "author": "Arun C.",
+        "rating": 5,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 12
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 5,
+        "review": "Surprisingly feature-loaded for the price. Competitors charge more for less.",
+        "helpful_votes": 39
+      }
+    ]
+  },
+  {
+    "id": "tata_altroz_xz",
+    "make": "Tata",
+    "model": "Altroz",
+    "variant": "XZ+",
+    "price_lakh": 9.79,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 19.86,
+    "engine_cc": 1199,
+    "safety_stars": 5,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "5-star NCAP rating was the main reason I bought this. Feels solid in build.",
+        "helpful_votes": 20
+      },
+      {
+        "author": "Karan B.",
+        "rating": 3,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 32
+      },
+      {
+        "author": "Sneha T.",
+        "rating": 4,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 6
+      }
+    ]
+  },
+  {
+    "id": "tata_altroz_xz_dark",
+    "make": "Tata",
+    "model": "Altroz",
+    "variant": "XZ+ Dark Edition",
+    "price_lakh": 10.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 19.86,
+    "engine_cc": 1199,
+    "safety_stars": 5,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "premium"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Divya K.",
+        "rating": 4,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 41
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 5,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 5
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 3,
+        "review": "Safety features like ESP and multiple airbags give great peace of mind.",
+        "helpful_votes": 33
+      }
+    ]
+  },
+  {
+    "id": "honda_brio_smt",
+    "make": "Honda",
+    "model": "Jazz",
+    "variant": "V CVT",
+    "price_lakh": 10.1,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.1,
+    "engine_cc": 1199,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "comfort",
+      "premium"
+    ],
+    "user_rating": 4.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Pooja H.",
+        "rating": 5,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 12
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 27
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 15
+      }
+    ]
+  },
+  {
+    "id": "vw_polo_highline",
+    "make": "Volkswagen",
+    "model": "Polo",
+    "variant": "Highline TSI",
+    "price_lakh": 9.99,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 17.4,
+    "engine_cc": 999,
+    "safety_stars": 4,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "performance",
+      "premium",
+      "highway"
+    ],
+    "user_rating": 4.2,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Rohit G.",
+        "rating": 5,
+        "review": "Sporty chassis and sharp steering make it fun to drive on weekends.",
+        "helpful_votes": 51
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 4,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 6
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Feels like a luxury car from inside. Worth every rupee.",
+        "helpful_votes": 41
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 3,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 10
+      }
+    ]
+  },
+  {
+    "id": "hyundai_santro_sportz",
+    "make": "Hyundai",
+    "model": "Santro",
+    "variant": "Sportz",
+    "price_lakh": 5.79,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 20.3,
+    "engine_cc": 1086,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car",
+      "family"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "As a new driver, the light steering and compact size built my confidence.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 19
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Bought this for family trips. Boot space is excellent and ride is comfortable.",
+        "helpful_votes": 46
+      }
+    ]
+  },
+  {
+    "id": "renault_kwid_rxt",
+    "make": "Renault",
+    "model": "Kwid",
+    "variant": "RXT 1.0",
+    "price_lakh": 4.79,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 22.3,
+    "engine_cc": 999,
+    "safety_stars": 2,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Meera P.",
+        "rating": 3,
+        "review": "Started driving with this. Insurance is affordable and resale is good.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 28
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 37
+      }
+    ]
+  },
+  {
+    "id": "datsun_redi_go_t",
+    "make": "Datsun",
+    "model": "Redi-GO",
+    "variant": "T(O)",
+    "price_lakh": 4.29,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 22.5,
+    "engine_cc": 799,
+    "safety_stars": 2,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Tight budget, no regrets. Does everything I need without breaking the bank.",
+        "helpful_votes": 52
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 4,
+        "review": "Started driving with this. Insurance is affordable and resale is good.",
+        "helpful_votes": 44
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 9
+      }
+    ]
+  },
+  {
+    "id": "skoda_rapid_style",
+    "make": "Skoda",
+    "model": "Rapid",
+    "variant": "Style TSI",
+    "price_lakh": 13.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.4,
+    "engine_cc": 999,
+    "safety_stars": 4,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "comfort",
+      "premium",
+      "performance"
+    ],
+    "user_rating": 4.2,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 31
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Turbocharged engine is peppy and responsive. 0-100 in under 9 seconds.",
+        "helpful_votes": 35
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 33
+      },
+      {
+        "author": "Karan B.",
+        "rating": 4,
+        "review": "Infotainment and ADAS features rival cars costing 5L more.",
+        "helpful_votes": 30
+      }
+    ]
+  },
+  {
+    "id": "honda_city_diesel",
+    "make": "Honda",
+    "model": "City",
+    "variant": "ZX Diesel MT",
+    "price_lakh": 14.99,
+    "fuel_type": "Diesel",
+    "transmission": "Manual",
+    "mileage_kmpl": 24.1,
+    "engine_cc": 1498,
+    "safety_stars": 4,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "budget",
+      "family",
+      "diesel"
+    ],
+    "user_rating": 4.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Arun C.",
+        "rating": 5,
+        "review": "Ideal for high-mileage users. Pays for itself in fuel savings.",
+        "helpful_votes": 15
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 25
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 5,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 47
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "Bought this for family trips. Boot space is excellent and ride is comfortable.",
+        "helpful_votes": 43
+      }
+    ]
+  },
+  {
+    "id": "toyota_yaris_j",
+    "make": "Toyota",
+    "model": "Yaris",
+    "variant": "J CVT",
+    "price_lakh": 10.5,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.8,
+    "engine_cc": 1496,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "city",
+      "comfort",
+      "family"
+    ],
+    "user_rating": 5.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Nisha A.",
+        "rating": 5,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 29
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Third row is usable for short trips. Overall a practical family vehicle.",
+        "helpful_votes": 3
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 5,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 3
+      }
+    ]
+  },
+  {
+    "id": "hyundai_verna_sx",
+    "make": "Hyundai",
+    "model": "Verna",
+    "variant": "SX Turbo CVT",
+    "price_lakh": 16.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.4,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "comfort",
+      "performance"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Manoj W.",
+        "rating": 4,
+        "review": "Infotainment and ADAS features rival cars costing 5L more.",
+        "helpful_votes": 50
+      },
+      {
+        "author": "Pranav M.",
+        "rating": 4,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Sneha T.",
+        "rating": 5,
+        "review": "Power delivery is linear and confidence-inspiring on highways.",
+        "helpful_votes": 15
+      },
+      {
+        "author": "Pranav M.",
+        "rating": 3,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 22
+      }
+    ]
+  },
+  {
+    "id": "hyundai_verna_diesel",
+    "make": "Hyundai",
+    "model": "Verna",
+    "variant": "SX Diesel MT",
+    "price_lakh": 15.49,
+    "fuel_type": "Diesel",
+    "transmission": "Manual",
+    "mileage_kmpl": 25.0,
+    "engine_cc": 1493,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "diesel",
+      "budget",
+      "family"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Diesel refinement has improved a lot. Not noisy at all.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Lakshmi R.",
+        "rating": 5,
+        "review": "Perfect for school runs and family outings. Easy to load and unload.",
+        "helpful_votes": 39
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 28
+      }
+    ]
+  },
+  {
+    "id": "maruti_ciaz_alpha",
+    "make": "Maruti Suzuki",
+    "model": "Ciaz",
+    "variant": "Alpha Hybrid",
+    "price_lakh": 10.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 20.65,
+    "engine_cc": 1462,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "comfort",
+      "family"
+    ],
+    "user_rating": 4.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Nikhil V.",
+        "rating": 4,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 31
+      },
+      {
+        "author": "Divya K.",
+        "rating": 5,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 29
+      },
+      {
+        "author": "Karan B.",
+        "rating": 5,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 26
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Great family car. NCAP rating gave us confidence, kids are safe.",
+        "helpful_votes": 32
+      }
+    ]
+  },
+  {
+    "id": "kia_k3_luxury",
+    "make": "Kia",
+    "model": "K3",
+    "variant": "Luxury AT",
+    "price_lakh": 14.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.0,
+    "engine_cc": 1497,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Ravi J.",
+        "rating": 5,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 45
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 3,
+        "review": "Feels like a luxury car from inside. Worth every rupee.",
+        "helpful_votes": 32
+      },
+      {
+        "author": "Sneha T.",
+        "rating": 3,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 24
+      }
+    ]
+  },
+  {
+    "id": "nissan_magnite_turbo",
+    "make": "Nissan",
+    "model": "Magnite",
+    "variant": "XV Premium Turbo CVT",
+    "price_lakh": 11.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.7,
+    "engine_cc": 999,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "comfort"
+    ],
+    "user_rating": 5.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Lakshmi R.",
+        "rating": 5,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 39
+      },
+      {
+        "author": "Arjun S.",
+        "rating": 5,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 43
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 5,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 29
+      }
+    ]
+  },
+  {
+    "id": "renault_kiger_rxt",
+    "make": "Renault",
+    "model": "Kiger",
+    "variant": "RXT Turbo CVT",
+    "price_lakh": 11.19,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 18.2,
+    "engine_cc": 999,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "comfort"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Meera P.",
+        "rating": 3,
+        "review": "Climate control and ventilated seats make summer drives pleasant.",
+        "helpful_votes": 5
+      },
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "review": "City driving is effortless. Tight turning radius is a lifesaver in crowded lanes.",
+        "helpful_votes": 17
+      },
+      {
+        "author": "Karan B.",
+        "rating": 4,
+        "review": "Surprisingly feature-loaded for the price. Competitors charge more for less.",
+        "helpful_votes": 31
+      }
+    ]
+  },
+  {
+    "id": "ford_ecosport_titanium",
+    "make": "Ford",
+    "model": "EcoSport",
+    "variant": "Titanium Plus",
+    "price_lakh": 11.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 17.0,
+    "engine_cc": 999,
+    "safety_stars": 4,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "comfort",
+      "off-road"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sanjay P.",
+        "rating": 3,
+        "review": "Weekend adventure car. Handles broken roads and river crossings well.",
+        "helpful_votes": 13
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 7
+      },
+      {
+        "author": "Karan B.",
+        "rating": 4,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 47
+      }
+    ]
+  },
+  {
+    "id": "toyota_glanza_s",
+    "make": "Toyota",
+    "model": "Glanza",
+    "variant": "S CVT",
+    "price_lakh": 10.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 22.4,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "comfort"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Arjun S.",
+        "rating": 3,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 11
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 5
+      },
+      {
+        "author": "Nisha A.",
+        "rating": 5,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 13
+      }
+    ]
+  },
+  {
+    "id": "maruti_ignis_zeta",
+    "make": "Maruti Suzuki",
+    "model": "Ignis",
+    "variant": "Zeta AMT",
+    "price_lakh": 8.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 20.89,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Suresh N.",
+        "rating": 5,
+        "review": "As a new driver, the light steering and compact size built my confidence.",
+        "helpful_votes": 24
+      },
+      {
+        "author": "Nisha A.",
+        "rating": 3,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 43
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 14
+      }
+    ]
+  },
+  {
+    "id": "hyundai_exter_sx",
+    "make": "Hyundai",
+    "model": "Exter",
+    "variant": "SX Connect",
+    "price_lakh": 9.89,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 19.4,
+    "engine_cc": 1197,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car",
+      "comfort"
+    ],
+    "user_rating": 4.5,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Sneha T.",
+        "rating": 5,
+        "review": "Perfect first car. Easy to drive, low maintenance and fits my budget.",
+        "helpful_votes": 17
+      },
+      {
+        "author": "Arun C.",
+        "rating": 5,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Meera P.",
+        "rating": 4,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 13
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 4,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 19
+      }
+    ]
+  },
+  {
+    "id": "tata_punch_ev",
+    "make": "Tata",
+    "model": "Punch EV",
+    "variant": "Empowered+",
+    "price_lakh": 14.99,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "electric",
+      "safety",
+      "budget"
+    ],
+    "user_rating": 3.2,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Arun C.",
+        "rating": 3,
+        "review": "Instant torque is addictive. Acceleration in city traffic is amazing.",
+        "helpful_votes": 13
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 3,
+        "review": "Ideal for Bangalore/Delhi traffic. Compact size and good mileage.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 34
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 3,
+        "review": "5-star NCAP rating was the main reason I bought this. Feels solid in build.",
+        "helpful_votes": 25
+      }
+    ],
+    "range_km": 421
+  },
+  {
+    "id": "honda_wrv_vx",
+    "make": "Honda",
+    "model": "WR-V",
+    "variant": "VX CVT",
+    "price_lakh": 11.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.5,
+    "engine_cc": 1199,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "family",
+      "comfort"
+    ],
+    "user_rating": 4.8,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Arjun S.",
+        "rating": 4,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 27
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 5,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 38
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Spacious enough for a family of 4 plus luggage. Kids love the rear AC vents.",
+        "helpful_votes": 51
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 29
+      }
+    ]
+  },
+  {
+    "id": "jeep_compass_sport",
+    "make": "Jeep",
+    "model": "Compass",
+    "variant": "Sport 1.4 Turbo",
+    "price_lakh": 20.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 14.7,
+    "engine_cc": 1368,
+    "safety_stars": 4,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "off-road",
+      "performance"
+    ],
+    "user_rating": 3.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "4WD system is confidence-inspiring on loose gravel and mud.",
+        "helpful_votes": 13
+      },
+      {
+        "author": "Meera P.",
+        "rating": 3,
+        "review": "Sporty chassis and sharp steering make it fun to drive on weekends.",
+        "helpful_votes": 3
+      },
+      {
+        "author": "Meera P.",
+        "rating": 3,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 11
+      }
+    ]
+  },
+  {
+    "id": "mg_hector_style",
+    "make": "MG",
+    "model": "Hector",
+    "variant": "Style Turbo",
+    "price_lakh": 15.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 14.16,
+    "engine_cc": 1451,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Perfect for school runs and family outings. Easy to load and unload.",
+        "helpful_votes": 51
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 44
+      },
+      {
+        "author": "Priya S.",
+        "rating": 5,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 31
+      }
+    ]
+  },
+  {
+    "id": "mg_hector_sharp",
+    "make": "MG",
+    "model": "Hector",
+    "variant": "Sharp Turbo DCT",
+    "price_lakh": 20.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 14.16,
+    "engine_cc": 1451,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "family",
+      "premium",
+      "comfort",
+      "highway"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 42
+      },
+      {
+        "author": "Amit K.",
+        "rating": 4,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 17
+      },
+      {
+        "author": "Pranav M.",
+        "rating": 5,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Divya K.",
+        "rating": 3,
+        "review": "Third row is usable for short trips. Overall a practical family vehicle.",
+        "helpful_votes": 42
+      }
+    ]
+  },
+  {
+    "id": "mg_astor_style",
+    "make": "MG",
+    "model": "Astor",
+    "variant": "Style Turbo CVT",
+    "price_lakh": 14.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 15.84,
+    "engine_cc": 1349,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "highway",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 4.2,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Pranav M.",
+        "rating": 4,
+        "review": "Seats are well cushioned for long drives. Rear passengers don't complain.",
+        "helpful_votes": 46
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "Great city car, easy to maneuver in traffic. AC is strong too.",
+        "helpful_votes": 46
+      },
+      {
+        "author": "Divya K.",
+        "rating": 4,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 36
+      }
+    ]
+  },
+  {
+    "id": "nissan_kicks_xv",
+    "make": "Nissan",
+    "model": "Kicks",
+    "variant": "XV Premium Turbo",
+    "price_lakh": 14.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 14.23,
+    "engine_cc": 1330,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "comfort",
+      "premium"
+    ],
+    "user_rating": 3.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 34
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 3,
+        "review": "Surprisingly stable on highways. Cruises well at 100 kmph.",
+        "helpful_votes": 5
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 3,
+        "review": "Infotainment and ADAS features rival cars costing 5L more.",
+        "helpful_votes": 15
+      }
+    ]
+  },
+  {
+    "id": "citroen_c3_you",
+    "make": "Citroen",
+    "model": "C3",
+    "variant": "You! Turbo",
+    "price_lakh": 9.19,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 19.4,
+    "engine_cc": 1199,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "comfort"
+    ],
+    "user_rating": 4.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Rohit G.",
+        "rating": 5,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 3
+      },
+      {
+        "author": "Meera P.",
+        "rating": 5,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 15
+      },
+      {
+        "author": "Pranav M.",
+        "rating": 4,
+        "review": "Perfect for daily city commutes. Parking is a breeze and fuel costs are very low.",
+        "helpful_votes": 13
+      }
+    ]
+  },
+  {
+    "id": "citroen_c5_shine",
+    "make": "Citroen",
+    "model": "C5 Aircross",
+    "variant": "Shine",
+    "price_lakh": 33.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 13.8,
+    "engine_cc": 1598,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "comfort",
+      "luxury"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Sound system and cabin insulation are segment-best.",
+        "helpful_votes": 15
+      },
+      {
+        "author": "Manoj W.",
+        "rating": 3,
+        "review": "Surprisingly stable on highways. Cruises well at 100 kmph.",
+        "helpful_votes": 25
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 27
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Suspension tuning is ideal for Indian roads. Not too soft, not too stiff.",
+        "helpful_votes": 27
+      }
+    ]
+  },
+  {
+    "id": "mg_gloster_savvy",
+    "make": "MG",
+    "model": "Gloster",
+    "variant": "Savvy AWD",
+    "price_lakh": 42.99,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 13.2,
+    "engine_cc": 1996,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "luxury",
+      "family"
+    ],
+    "user_rating": 3.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Rahul M.",
+        "rating": 3,
+        "review": "Bought this for family trips. Boot space is excellent and ride is comfortable.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 4,
+        "review": "Planted feel at high speeds. Ideal for weekend highway trips.",
+        "helpful_votes": 19
+      },
+      {
+        "author": "Nisha A.",
+        "rating": 3,
+        "review": "Feels like a different class of car. Every surface is premium.",
+        "helpful_votes": 30
+      }
+    ]
+  },
+  {
+    "id": "toyota_fortuner_legender",
+    "make": "Toyota",
+    "model": "Fortuner",
+    "variant": "Legender 4x4",
+    "price_lakh": 49.99,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 10.01,
+    "engine_cc": 2755,
+    "safety_stars": 4,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "off-road",
+      "luxury"
+    ],
+    "user_rating": 5.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Divya K.",
+        "rating": 5,
+        "review": "Sound system and cabin insulation are segment-best.",
+        "helpful_votes": 34
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 5,
+        "review": "Executive feel. Colleagues always compliment the interior quality.",
+        "helpful_votes": 52
+      },
+      {
+        "author": "Karan B.",
+        "rating": 5,
+        "review": "4WD system is confidence-inspiring on loose gravel and mud.",
+        "helpful_votes": 23
+      }
+    ]
+  },
+  {
+    "id": "ford_endeavour_titanium",
+    "make": "Ford",
+    "model": "Endeavour",
+    "variant": "Titanium Plus",
+    "price_lakh": 38.99,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 14.37,
+    "engine_cc": 1996,
+    "safety_stars": 4,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "highway",
+      "premium",
+      "off-road",
+      "family"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Ananya B.",
+        "rating": 3,
+        "review": "Spacious enough for a family of 4 plus luggage. Kids love the rear AC vents.",
+        "helpful_votes": 17
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 20
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 5,
+        "review": "Planted feel at high speeds. Ideal for weekend highway trips.",
+        "helpful_votes": 18
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "Weekend adventure car. Handles broken roads and river crossings well.",
+        "helpful_votes": 36
+      }
+    ]
+  },
+  {
+    "id": "mahindra_xuv400_pro",
+    "make": "Mahindra",
+    "model": "XUV400",
+    "variant": "Pro EV",
+    "price_lakh": 17.49,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "electric",
+      "safety",
+      "budget"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Nisha A.",
+        "rating": 4,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 50
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Running cost is Rs1/km vs Rs7/km on petrol. ROI in under 3 years.",
+        "helpful_votes": 51
+      },
+      {
+        "author": "Divya K.",
+        "rating": 4,
+        "review": "ADAS features work well in city. Lane assist and auto braking are a bonus.",
+        "helpful_votes": 51
+      }
+    ],
+    "range_km": 375
+  },
+  {
+    "id": "byd_atto3_premium",
+    "make": "BYD",
+    "model": "Atto 3",
+    "variant": "Premium",
+    "price_lakh": 29.99,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "electric",
+      "premium",
+      "comfort",
+      "highway"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Divya K.",
+        "rating": 5,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 21
+      },
+      {
+        "author": "Arun C.",
+        "rating": 4,
+        "review": "Zero fuel cost changes everything. Charging at home overnight is super convenient.",
+        "helpful_votes": 40
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Handles highway overtakes confidently. Fuel efficiency drops a bit but manageable.",
+        "helpful_votes": 24
+      },
+      {
+        "author": "Suresh N.",
+        "rating": 3,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 6
+      }
+    ],
+    "range_km": 521
+  },
+  {
+    "id": "mg_zs_ev_excite",
+    "make": "MG",
+    "model": "ZS EV",
+    "variant": "Excite",
+    "price_lakh": 21.99,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 3,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "electric",
+      "city",
+      "comfort",
+      "budget"
+    ],
+    "user_rating": 3.8,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "City driving is effortless. Tight turning radius is a lifesaver in crowded lanes.",
+        "helpful_votes": 40
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 3,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 23
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 3
+      },
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Range anxiety is real initially but 300+ km is enough for weekly use.",
+        "helpful_votes": 11
+      }
+    ],
+    "range_km": 461
+  },
+  {
+    "id": "volvo_xc40_recharge",
+    "make": "Volvo",
+    "model": "XC40 Recharge",
+    "variant": "Plus",
+    "price_lakh": 57.9,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "electric",
+      "premium",
+      "luxury",
+      "safety"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "ADAS features work well in city. Lane assist and auto braking are a bonus.",
+        "helpful_votes": 27
+      },
+      {
+        "author": "Lakshmi R.",
+        "rating": 3,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 20
+      },
+      {
+        "author": "Sneha T.",
+        "rating": 4,
+        "review": "Instant torque is addictive. Acceleration in city traffic is amazing.",
+        "helpful_votes": 49
+      }
+    ],
+    "range_km": 418
+  },
+  {
+    "id": "maruti_xl6_zxi",
+    "make": "Maruti Suzuki",
+    "model": "XL6",
+    "variant": "ZXi Plus",
+    "price_lakh": 14.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 20.97,
+    "engine_cc": 1462,
+    "safety_stars": 3,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "comfort",
+      "premium"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Pranav M.",
+        "rating": 5,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 19
+      },
+      {
+        "author": "Ravi J.",
+        "rating": 4,
+        "review": "Bought this for family trips. Boot space is excellent and ride is comfortable.",
+        "helpful_votes": 21
+      },
+      {
+        "author": "Suresh N.",
+        "rating": 4,
+        "review": "Feels like a luxury car from inside. Worth every rupee.",
+        "helpful_votes": 52
+      }
+    ]
+  },
+  {
+    "id": "renault_triber_rxt",
+    "make": "Renault",
+    "model": "Triber",
+    "variant": "RXT",
+    "price_lakh": 7.99,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 18.51,
+    "engine_cc": 999,
+    "safety_stars": 3,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "budget",
+      "city"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Rohit G.",
+        "rating": 5,
+        "review": "Great family car. NCAP rating gave us confidence, kids are safe.",
+        "helpful_votes": 43
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 4,
+        "review": "Low cost of ownership. Service is affordable and widely available.",
+        "helpful_votes": 12
+      },
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "City driving is effortless. Tight turning radius is a lifesaver in crowded lanes.",
+        "helpful_votes": 11
+      }
+    ]
+  },
+  {
+    "id": "datsun_go_plus_t",
+    "make": "Datsun",
+    "model": "GO+",
+    "variant": "T",
+    "price_lakh": 6.49,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "mileage_kmpl": 19.18,
+    "engine_cc": 1198,
+    "safety_stars": 2,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "budget",
+      "city"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 17
+      },
+      {
+        "author": "Karan B.",
+        "rating": 4,
+        "review": "Bought this for family trips. Boot space is excellent and ride is comfortable.",
+        "helpful_votes": 39
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "My daily driver for office. Low maintenance and smooth in stop-go traffic.",
+        "helpful_votes": 40
+      }
+    ]
+  },
+  {
+    "id": "kia_carnival_limousine",
+    "make": "Kia",
+    "model": "Carnival",
+    "variant": "Limousine Plus",
+    "price_lakh": 36.99,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "mileage_kmpl": 13.66,
+    "engine_cc": 2199,
+    "safety_stars": 3,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "premium",
+      "luxury",
+      "highway"
+    ],
+    "user_rating": 4.0,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Pooja H.",
+        "rating": 4,
+        "review": "Feels like a different class of car. Every surface is premium.",
+        "helpful_votes": 8
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 52
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 4,
+        "review": "Highway performance is solid. Engine doesn't feel strained at high speeds.",
+        "helpful_votes": 10
+      }
+    ]
+  },
+  {
+    "id": "toyota_innova_hycross",
+    "make": "Toyota",
+    "model": "Innova HyCross",
+    "variant": "ZX Hybrid",
+    "price_lakh": 31.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 21.1,
+    "engine_cc": 2487,
+    "safety_stars": 3,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "highway",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 4.0,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "Perfect for school runs and family outings. Easy to load and unload.",
+        "helpful_votes": 46
+      },
+      {
+        "author": "Lakshmi R.",
+        "rating": 4,
+        "review": "Ride quality is the best in class. Absorbs potholes well.",
+        "helpful_votes": 42
+      },
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Premium feel inside the cabin. Soft-touch materials and ambient lighting impress.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Kavita L.",
+        "rating": 4,
+        "review": "Great for long drives. Comfortable seats and good NVH levels.",
+        "helpful_votes": 35
+      }
+    ]
+  },
+  {
+    "id": "mahindra_bolero_neo_n10",
+    "make": "Mahindra",
+    "model": "Bolero Neo",
+    "variant": "N10",
+    "price_lakh": 11.99,
+    "fuel_type": "Diesel",
+    "transmission": "Manual",
+    "mileage_kmpl": 16.96,
+    "engine_cc": 1497,
+    "safety_stars": 3,
+    "body_type": "MUV",
+    "use_case_tags": [
+      "family",
+      "off-road",
+      "budget",
+      "adventure"
+    ],
+    "user_rating": 4.8,
+    "review_count": 4,
+    "user_reviews": [
+      {
+        "author": "Karan B.",
+        "rating": 5,
+        "review": "The go-anywhere attitude is real. Took it off the beaten path regularly.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 4,
+        "review": "Best value for money in this segment. No compromises on essentials.",
+        "helpful_votes": 47
+      },
+      {
+        "author": "Nikhil V.",
+        "rating": 5,
+        "review": "Ground clearance is generous. Off-road modes actually work.",
+        "helpful_votes": 16
+      },
+      {
+        "author": "Lakshmi R.",
+        "rating": 5,
+        "review": "Perfect for school runs and family outings. Easy to load and unload.",
+        "helpful_votes": 30
+      }
+    ]
+  },
+  {
+    "id": "maruti_spresso_cng",
+    "make": "Maruti Suzuki",
+    "model": "S-Presso",
+    "variant": "LXi CNG",
+    "price_lakh": 5.99,
+    "fuel_type": "CNG",
+    "transmission": "Manual",
+    "mileage_kmpl": 31.2,
+    "engine_cc": 998,
+    "safety_stars": 2,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sunita R.",
+        "rating": 4,
+        "review": "Perfect for daily city commutes. Low fuel costs and easy parking.",
+        "helpful_votes": 10
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "review": "Perfect first car. Easy to drive and fits my budget.",
+        "helpful_votes": 12
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 5,
+        "review": "Best value for money in this segment.",
+        "helpful_votes": 20
+      }
+    ]
+  },
+  {
+    "id": "hyundai_i20_n_line",
+    "make": "Hyundai",
+    "model": "i20 N Line",
+    "variant": "N6 DCT",
+    "price_lakh": 13.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 20.35,
+    "engine_cc": 998,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "performance",
+      "premium",
+      "highway"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sunita R.",
+        "rating": 5,
+        "review": "Feels like a luxury car from inside.",
+        "helpful_votes": 14
+      },
+      {
+        "author": "Deepa N.",
+        "rating": 4,
+        "review": "Great for long drives. Comfortable seats.",
+        "helpful_votes": 8
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 4,
+        "review": "Sporty chassis and sharp steering make it fun.",
+        "helpful_votes": 16
+      }
+    ]
+  },
+  {
+    "id": "toyota_camry_hybrid",
+    "make": "Toyota",
+    "model": "Camry",
+    "variant": "Hybrid",
+    "price_lakh": 46.99,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 19.16,
+    "engine_cc": 2487,
+    "safety_stars": 3,
+    "body_type": "Sedan",
+    "use_case_tags": [
+      "highway",
+      "luxury",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "review": "Seats are well cushioned for long drives.",
+        "helpful_votes": 41
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 5,
+        "review": "Premium feel inside the cabin.",
+        "helpful_votes": 9
+      },
+      {
+        "author": "Shreya D.",
+        "rating": 4,
+        "review": "Surprisingly stable on highways at 100 kmph.",
+        "helpful_votes": 8
+      }
+    ]
+  },
+  {
+    "id": "mg_comet_ev",
+    "make": "MG",
+    "model": "Comet EV",
+    "variant": "Excite",
+    "price_lakh": 7.98,
+    "fuel_type": "Electric",
+    "transmission": "Automatic",
+    "mileage_kmpl": 0,
+    "engine_cc": 0,
+    "safety_stars": 3,
+    "body_type": "Hatchback",
+    "use_case_tags": [
+      "city",
+      "electric",
+      "budget",
+      "first-car"
+    ],
+    "user_rating": 4.3,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Priya S.",
+        "rating": 5,
+        "review": "Perfect first car. Easy to drive and fits my budget.",
+        "helpful_votes": 20
+      },
+      {
+        "author": "Ananya B.",
+        "rating": 5,
+        "review": "Zero fuel cost changes everything.",
+        "helpful_votes": 25
+      },
+      {
+        "author": "Rohit G.",
+        "rating": 3,
+        "review": "Low cost of ownership, service is affordable.",
+        "helpful_votes": 40
+      }
+    ],
+    "range_km": 230
+  },
+  {
+    "id": "mahindra_xuv3xo_ax7",
+    "make": "Mahindra",
+    "model": "XUV 3XO",
+    "variant": "AX7 Turbo AT",
+    "price_lakh": 16.49,
+    "fuel_type": "Petrol",
+    "transmission": "Automatic",
+    "mileage_kmpl": 17.9,
+    "engine_cc": 1197,
+    "safety_stars": 5,
+    "body_type": "SUV",
+    "use_case_tags": [
+      "city",
+      "safety",
+      "premium",
+      "comfort"
+    ],
+    "user_rating": 3.7,
+    "review_count": 3,
+    "user_reviews": [
+      {
+        "author": "Sanjay P.",
+        "rating": 4,
+        "review": "Feels like a luxury car from inside.",
+        "helpful_votes": 3
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 3,
+        "review": "Seats are well cushioned for long drives.",
+        "helpful_votes": 43
+      },
+      {
+        "author": "Rahul M.",
+        "rating": 4,
+        "review": "Great city car, easy to maneuver in traffic.",
+        "helpful_votes": 10
+      }
+    ]
+  }
+]

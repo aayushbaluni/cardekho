@@ -1,36 +1,122 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CarDekho AI — Intelligent Car Research Platform
+
+CarDekho AI is an AI-powered car research platform built for Indian buyers. It helps you discover the right vehicle through intelligent recommendations, advanced filtering, and side-by-side comparisons. Browse a curated catalog of 100 cars with detailed specs and reviews, then refine your search by budget, body type, fuel, safety, and use case. Conversational AI advisors and LangGraph-powered agents guide you from exploration to a confident shortlist.
+
+## Tech Stack
+
+- **Framework:** Next.js 14 (App Router)
+- **UI:** shadcn/ui + Tailwind CSS
+- **State:** Zustand
+- **Database & Auth:** Supabase (PostgreSQL + Auth)
+- **AI:** Azure OpenAI GPT-4o
+- **Agents:** LangChain + LangGraph
+- **Markdown:** react-markdown
+
+## Features
+
+- 100 cars with specs and reviews
+- Advanced filtering (price, body type, fuel, safety, use case)
+- AI-powered recommendations via LangGraph agents
+- Conversational AI chat advisor
+- Side-by-side car comparison
+- Shortlisting with anonymous (localStorage) and authenticated (Supabase) sync
+- AI Finder guided recommendation page
+- User authentication (Supabase Auth)
+
+## Prerequisites
+
+- Node.js >= 20
+- npm
+- Supabase project
+- Azure OpenAI resource
 
 ## Getting Started
 
-First, run the development server:
+1. **Clone the repository**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+   ```bash
+   git clone <repository-url>
+   cd cardekho
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Configure environment variables**
+
+   Copy `.env.example` to `.env.local` and fill in your Supabase and Azure OpenAI credentials.
+
+   ```bash
+   cp .env.example .env.local
+   ```
+
+4. **Seed the database**
+
+   Start the dev server (see step 5), then run:
+
+   ```bash
+   curl -X POST http://localhost:3001/api/seed
+   ```
+
+5. **Start the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Project Structure
+
+```
+cardekho/
+├── app/                 # Next.js App Router pages and API routes
+│   ├── api/             # REST endpoints (cars, AI, seed, shortlist)
+│   ├── cars/            # Car detail pages
+│   ├── ai-recommend/    # AI Finder guided recommendation flow
+│   ├── shortlist/       # User shortlist page
+│   └── auth/            # Authentication page
+├── components/          # React UI components (filters, cards, AI panels)
+├── lib/
+│   ├── agents/          # LangGraph graphs, chains, prompts, guardrails
+│   ├── store/           # Zustand stores (filters, shortlist, AI state)
+│   └── supabase/        # Supabase client and server helpers
+└── data/                # Static car catalog (cars.json) and seed source
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Environment Variables
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All required variables are documented in [`.env.example`](.env.example). Copy that file to `.env.local` and replace the placeholder values with your own credentials.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Purpose |
+|----------|---------|
+| `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Public anon key for client-side auth |
+| `SUPABASE_SERVICE_ROLE_KEY` | Service role key for server-side operations |
+| `AZURE_OPENAI_ENDPOINT` | Azure OpenAI resource endpoint |
+| `AZURE_OPENAI_API_KEY` | Azure OpenAI API key |
+| `AZURE_OPENAI_DEPLOYMENT_NAME` | Model deployment name (e.g. gpt-4o) |
+| `AZURE_OPENAI_API_VERSION` | API version string |
 
-## Learn More
+## Architecture
 
-To learn more about Next.js, take a look at the following resources:
+```
+User
+  |
+  v
+Next.js Pages (app/)
+  |
+  v
+API Routes (app/api/)
+  |
+  v
+LangGraph Agents (lib/agents/)
+  |
+  v
+Azure OpenAI (GPT-4o)
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Pages and components call API routes for car data, AI recommendations, chat, comparison, and shortlist sync. API routes invoke LangGraph agent graphs in `lib/agents/`, which use Azure OpenAI for inference. Supabase backs persistent storage and authenticated shortlists when configured.
