@@ -33,9 +33,11 @@ export default function AuthPage() {
         router.push("/");
       }
     } else {
-      const { error } = await signUp(email, password);
+      const { error, session } = await signUp(email, password);
       if (error) {
         setError(error);
+      } else if (session) {
+        router.push("/");
       } else {
         setSuccess("Account created! Check your email to confirm, then sign in.");
         setMode("signin");
